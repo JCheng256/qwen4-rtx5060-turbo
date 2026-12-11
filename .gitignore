@@ -1,0 +1,26 @@
+# Model weights & large binary assets (never commit to Git)
+models/
+*.gguf
+*.gguf_file
+*.safetensors
+*.bin
+*.zip
+*.7z
+
+# Build & local runtime artifacts
+bin/
+build/
+llama.cpp/
+tools/
+.venv/
+.cache/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
